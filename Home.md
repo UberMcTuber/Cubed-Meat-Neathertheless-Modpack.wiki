@@ -3,10 +3,13 @@ Check out these Videos and mod pages to find out how to use the main overhaul mo
 ________________________________________________________________________________
         How to Use  Salty's Realistic Forgering
  -[Tools](https://www.youtube.com/watch?v=rDSLAYsPUak&t=1s)
-_sorry its not in English, it still shows how to do stuff though_
+
+_*sorry its not in English, it still shows how to do stuff though_
 
 -[Iron](https://www.youtube.com/watch?v=21il1ZoW5gQ)
 
 -[Gold/Copper](https://www.youtube.com/watch?v=6SFUfJfiyCM)
 
 -[Diamonds/Emeralds](https://www.youtube.com/watch?v=PbbqtagCeEI)
+
+-[Netherite](https://www.curseforge.com/minecraft/mc-mods/salty-s-realistic-forging)
