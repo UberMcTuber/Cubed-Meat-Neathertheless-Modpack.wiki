@@ -1,4 +1,12 @@
 Welcome to the Cubed-Meat-Neathertheless-Modpack wiki!
 Check out these Videos and mod pages to find out how to use the main overhaul mods let me know if you have any questions in the Issues page
+________________________________________________________________________________
+        How to Use  Salty's Realistic Forgering
+ -Tools](https://www.youtube.com/watch?v=rDSLAYsPUak&t=1s)
+_sorry its not in English, it still shows how to do stuff though_
 
-[How to Use  Salty's Realistic Forgering -Tools](https://www.youtube.com/watch?v=rDSLAYsPUak&t=1s)
+-[Iron](https://www.youtube.com/watch?v=21il1ZoW5gQ)
+
+-[Gold/Copper](https://www.youtube.com/watch?v=6SFUfJfiyCM)
+
+-[Diamonds/Emeralds](https://www.youtube.com/watch?v=PbbqtagCeEI)
