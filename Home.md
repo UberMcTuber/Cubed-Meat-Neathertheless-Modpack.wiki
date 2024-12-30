@@ -25,3 +25,5 @@ ________________________________________________________________________________
 [Hardcore Torches](https://www.curseforge.com/minecraft/mc-mods/hardcore-torches-forge)
 
 _*Just Read Through it if you have any questions_
+___________________________________________________________________________________________________
+_*let me know if i should add anything else to the wiki!_
