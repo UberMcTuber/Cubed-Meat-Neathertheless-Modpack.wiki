@@ -19,4 +19,9 @@ ________________________________________________________________________________
 
 [Tough beginnings ](https://www.curseforge.com/minecraft/mc-mods/tough-beginnings)
 
-_*Just read Through it if you have any questions_
+_*Just Read Through it if you have any questions_
+____________________________________________________________________________________
+
+[Hardcore Torches](https://www.curseforge.com/minecraft/mc-mods/hardcore-torches-forge)
+
+_*Just Read Through it if you have any questions_
