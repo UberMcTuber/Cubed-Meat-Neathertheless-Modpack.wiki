@@ -2,9 +2,6 @@ Welcome to the Cubed-Meat-Neathertheless-Modpack wiki!
 Check out these Videos and mod pages to find out how to use the main overhaul mods let me know if you have any questions in the Issues page
 ________________________________________________________________________________
         How to Use  Salty's Realistic Forgering
- -[Tools](https://www.youtube.com/watch?v=rDSLAYsPUak&t=1s)
-
-_*sorry its not in English, it still shows how to do stuff though_
 
 -[Iron](https://www.youtube.com/watch?v=21il1ZoW5gQ)
 
@@ -13,3 +10,12 @@ _*sorry its not in English, it still shows how to do stuff though_
 -[Diamonds/Emeralds](https://www.youtube.com/watch?v=PbbqtagCeEI)
 
 -[Netherite](https://www.curseforge.com/minecraft/mc-mods/salty-s-realistic-forging)
+
+-[Tools](https://www.youtube.com/watch?v=rDSLAYsPUak&t=1s)
+
+_*sorry its not in English, it still shows how to do stuff though_
+________________________________________________________________________________
+
+[Tough beginnings ](https://www.curseforge.com/minecraft/mc-mods/tough-beginnings)
+
+_*Just read Through it if you have any questions_
